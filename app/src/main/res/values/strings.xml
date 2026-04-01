@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">HelloWorld</string>
+
+    <string name="hello_text">
+Hello World!\n\nNama: Dewi Rahma Fauziah\nNIM: 2405551171
+</string>
+
+</resources>
